@@ -1,4 +1,4 @@
-FROM alpine:3.24.4
+FROM alpine:3.25.0
 
 LABEL org.opencontainers.image.version=v1.3.3
 LABEL org.opencontainers.image.title="minidlna"
